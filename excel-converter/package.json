@@ -1,0 +1,34 @@
+{
+  "name": "excel-converter",
+  "version": "1.0.0",
+  "description": "Complete Excel file conversion service with React frontend, Node.js backend, and Python processing",
+  "scripts": {
+    "install-all": "npm run install-frontend && npm run install-backend && npm run install-python",
+    "install-frontend": "cd frontend && npm install",
+    "install-backend": "cd backend && npm install", 
+    "install-python": "cd python-converter && pip install -r requirements.txt",
+    "start": "concurrently \"npm run start-backend\" \"npm run start-frontend\"",
+    "start-frontend": "cd frontend && npm start",
+    "start-backend": "cd backend && npm run dev",
+    "start-production": "concurrently \"npm run start-backend-prod\" \"npm run start-frontend-prod\"",
+    "start-backend-prod": "cd backend && npm start",
+    "start-frontend-prod": "cd frontend && npm run build && serve -s build -l 3000",
+    "build": "cd frontend && npm run build",
+    "test": "cd frontend && npm test",
+    "setup": "npm run install-all && echo 'Setup complete! Run npm start to begin.'"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0",
+    "serve": "^14.2.0"
+  },
+  "keywords": [
+    "excel",
+    "converter",
+    "react",
+    "nodejs",
+    "python",
+    "file-processing"
+  ],
+  "author": "",
+  "license": "MIT"
+}
